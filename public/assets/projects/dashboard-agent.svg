@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+<defs>
+<radialGradient id="g"><stop stop-color="#153b47"/><stop offset="1" stop-color="#090e19"/></radialGradient>
+<pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#749cac" opacity=".25"/></pattern>
+<style>text{font:25px monospace;fill:#a6bdce}.title{font:600 33px Arial,sans-serif;fill:white}.mint{fill:#81ebbb}@media(prefers-reduced-motion:no-preference){.flow{animation:pulse 3s linear infinite}@keyframes pulse{to{stroke-dashoffset:-90}}}</style>
+</defs>
+<rect width="1200" height="750" fill="url(#g)"/><rect width="1200" height="750" fill="url(#dots)"/>
+<text x="42" y="62" class="title">Analytics delivery</text><text x="868" y="60" class="mint">02 / IN DEVELOPMENT</text>
+<path stroke="#34465b" d="M40 95H1160M40 655H1160"/>
+<path class="flow" d="M260 377H810" stroke="#81ebbb" stroke-dasharray="8 7" stroke-width="4"/>
+<g fill="#121e30" stroke="#455d75" stroke-width="2"><rect x="40" y="230" width="250" height="290" rx="22"/><rect x="365" y="185" width="300" height="380" rx="22"/><rect x="740" y="145" width="420" height="460" rx="22"/></g>
+<g text-anchor="middle"><text x="165" y="292">Approved PRD</text>
+<g stroke="#c0aeff" stroke-width="6" fill="none" stroke-linecap="round"><rect x="112" y="327" width="105" height="130" rx="10"/><path d="M136 359h55m-55 22h38m-38 22h26"/></g>
+<circle cx="214" cy="444" r="32" fill="#81ebbb"/><path d="M198 444l11 11 21-24" fill="none" stroke="#152632" stroke-width="7"/>
+<text x="515" y="245">Map metrics</text><path stroke="#84ccff" stroke-width="4" d="M425 300C500 300 530 350 605 350M425 350C500 350 530 300 605 300M425 398H605" fill="none"/>
+<g fill="#84ccff"><circle cx="425" cy="300" r="10"/><circle cx="425" cy="350" r="10"/><circle cx="425" cy="398" r="10"/><circle cx="605" cy="300" r="10"/><circle cx="605" cy="350" r="10"/><circle cx="605" cy="398" r="10"/></g>
+<rect x="389" y="449" width="252" height="77" rx="12" fill="#20394d"/><text x="515" y="496">Query pipeline</text>
+<text x="950" y="203" class="mint">Customer workspace</text>
+<path d="M785 259H1115M785 316H1115M785 373H1115" stroke="#37475d"/>
+<path d="M786 357L850 307 913 335 986 268 1040 294 1115 238" fill="none" stroke="#81ebbb" stroke-width="7"/>
+<path d="M805 505v-48m43 48v-92m43 92v-64m43 64v-104" stroke="#84ccff" stroke-width="25"/>
+<circle cx="1050" cy="455" r="46" stroke="#34465b" stroke-width="21" fill="none"/><circle cx="1050" cy="455" r="46" stroke="#c0aeff" stroke-width="21" stroke-dasharray="196 300" fill="none"/>
+<text x="950" y="566">Live dashboard</text></g>
+<text x="42" y="715" class="mint">PROPOSED FLOW   /   MAP   /   QUERY   /   VISUALIZE</text></svg>

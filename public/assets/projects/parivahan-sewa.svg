@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+<defs>
+<radialGradient id="wash" cx=".5" cy=".5" r=".73"><stop stop-color="#685127"/><stop offset="1" stop-color="#090d14"/></radialGradient>
+<linearGradient id="foil" x2=".8" y2="1"><stop stop-color="white"/><stop offset=".53" stop-color="#f3d880"/><stop offset="1" stop-color="#685127"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#f3d880" opacity=".25"/></pattern>
+</defs>
+<rect width="1200" height="750" fill="url(#wash)"/><rect width="1200" height="750" fill="url(#grid)"/>
+<g stroke="#f3d880" fill="none">
+<path d="M600 376L-1550 840" opacity=".3"/><path d="M600 376L-1410 840" opacity=".3"/><path d="M600 376L-1270 840" opacity=".3"/><path d="M600 376L-1130 840" opacity=".3"/><path d="M600 376L-990 840" opacity=".3"/><path d="M600 376L-850 840" opacity=".3"/><path d="M600 376L-710 840" opacity=".3"/><path d="M600 376L-570 840" opacity=".3"/><path d="M600 376L-430 840" opacity=".3"/><path d="M600 376L-290 840" opacity=".3"/><path d="M600 376L-150 840" opacity=".3"/><path d="M600 376L-10 840" opacity=".3"/><path d="M600 376L130 840" opacity=".3"/><path d="M600 376L270 840" opacity=".3"/><path d="M600 376L410 840" opacity=".3"/><path d="M600 376L550 840" opacity=".3"/><path d="M600 376L690 840" opacity=".3"/><path d="M600 376L830 840" opacity=".3"/><path d="M600 376L970 840" opacity=".3"/><path d="M600 376L1110 840" opacity=".3"/><path d="M600 376L1250 840" opacity=".3"/><path d="M600 376L1390 840" opacity=".3"/><path d="M600 376L1530 840" opacity=".3"/><path d="M600 376L1670 840" opacity=".3"/><path d="M600 376L1810 840" opacity=".3"/><path d="M600 376L1950 840" opacity=".3"/><path d="M600 376L2090 840" opacity=".3"/><path d="M600 376L2230 840" opacity=".3"/><path d="M600 376L2370 840" opacity=".3"/><path d="M600 376L2510 840" opacity=".3"/><path d="M600 376L2650 840" opacity=".3"/><path d="M600 376L2790 840" opacity=".3"/>
+<g transform="rotate(-6 600 375)">
+<rect x="227" y="260" width="746" height="230" rx="23" fill="#f6eeca"/><rect x="241" y="273" width="718" height="204" rx="15" stroke="#222" stroke-width="6"/>
+<text x="600" y="414" fill="#14191b" font-family="monospace" font-size="102" text-anchor="middle" font-weight="bold">TN 00 XX 0000</text>
+<path d="M185 300v-78h95M920 222h95v78M185 450v78h95M920 528h95v-78" stroke-width="6"/>
+<path d="M805 165v423" stroke-width="6" stroke="#ff7d52"/></g></g>
+<g fill="#f3d880" font-family="monospace" font-size="20" letter-spacing="4">
+<text x="80" y="133">PARIVAHAN SEWA</text><text x="1120" y="630" text-anchor="end">PLATE RECOGNITION</text>
+<path stroke="#f3d880" stroke-width="2" d="M80 620h40m-20 -20v40M1080 125h40m-20 -20v40"/></g>
+</svg>

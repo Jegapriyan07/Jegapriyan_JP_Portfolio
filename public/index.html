@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050505" />
+    <title>Jegapriyan D — Forward Deployed Engineer &amp; AI Engineer</title>
+    <meta
+      name="description"
+      content="Jegapriyan D — Forward Deployed Engineer (FDE), AI Engineer, and Business Automation builder. AI Automation Intern at Zoho Analytics. Custom tools, workflow automation and shared dashboards for small businesses and managers."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Jegapriyan D — Forward Deployed Engineer &amp; AI Engineer" />
+    <meta
+      property="og:description"
+      content="Explore my work at Zoho Analytics, the AquaSentry app and JP Automation Studio’s work with business workflows."
+    />
+    <meta property="og:image" content="assets/about-portrait.jpg" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050505'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23e8e4dc' font-family='system-ui,sans-serif' font-weight='900' font-size='28'%3EJD%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Fixed Top Navigation -->
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <div class="site-nav__inner">
+        <a href="#home" aria-label="Jegapriyan D" class="nav-brand">
+          <span aria-hidden="true" class="nav-brand__text">
+            JEGAPRIYAN<span class="nav-brand__last-wrap"><span class="nav-brand__last">&nbsp;D</span></span>
+          </span>
+          <span class="nav-brand__rule" aria-hidden="true"></span>
+        </a>
+
+        <ul class="nav-links">
+          <li>
+            <a href="#home" class="nav-link is-active" data-nav="home">
+              Home<span class="nav-link__rule" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a href="#about" class="nav-link" data-nav="about">
+              About<span class="nav-link__rule" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a href="#experience" class="nav-link" data-nav="experience">
+              Experience<span class="nav-link__rule" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a href="#project" class="nav-link" data-nav="project">
+              Projects<span class="nav-link__rule" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a href="#milestones" class="nav-link" data-nav="milestones">
+              Milestones<span class="nav-link__rule" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a href="#collaboration" class="nav-link" data-nav="collaboration">
+              Studio<span class="nav-link__rule" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" class="nav-link" data-nav="contact">
+              Contact<span class="nav-link__rule" aria-hidden="true"></span>
+            </a>
+          </li>
+        </ul>
+
+        <button
+          type="button"
+          id="nav-toggle"
+          class="nav-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+        </button>
+      </div>
+      <div class="nav-progress" id="nav-progress" aria-hidden="true"></div>
+    </nav>
+
+    <!-- Full-Screen Mobile Navigation Overlay -->
+    <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+      <ul class="mobile-menu__list">
+        <li class="mobile-menu__item" style="transition-delay: 120ms;">
+          <a href="#home" class="mobile-menu__link">Home</a>
+        </li>
+        <li class="mobile-menu__item" style="transition-delay: 180ms;">
+          <a href="#about" class="mobile-menu__link">About</a>
+        </li>
+        <li class="mobile-menu__item" style="transition-delay: 240ms;">
+          <a href="#experience" class="mobile-menu__link">Experience</a>
+        </li>
+        <li class="mobile-menu__item" style="transition-delay: 300ms;">
+          <a href="#project" class="mobile-menu__link">Projects</a>
+        </li>
+        <li class="mobile-menu__item" style="transition-delay: 360ms;">
+          <a href="#milestones" class="mobile-menu__link">Milestones</a>
+        </li>
+        <li class="mobile-menu__item" style="transition-delay: 420ms;">
+          <a href="#collaboration" class="mobile-menu__link">Automation Studio</a>
+        </li>
+        <li class="mobile-menu__item" style="transition-delay: 480ms;">
+          <a href="#contact" class="mobile-menu__link">Contact</a>
+        </li>
+      </ul>
+    </div>
+
+    <main>
+      <!-- =================================================================
+           Section 1: Hero & Preloader Intro (#home)
+           ================================================================= -->
+      <section id="home" class="hero">
+        <div class="hero__orbit" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="hero__portrait-glow" aria-hidden="true"></div>
+
+        <!-- Lockup: Kinetic Wordmark -> Morphs to PORTFOLIO -> Splits around Portrait -->
+        <div id="hero-lockup" class="hero__lockup">
+          <h1 id="hero-split-heading" class="hero__wordmark hero__wordmark--split" aria-label="Jegapriyan D — Portfolio">
+            <span id="split-left" class="text-gradient-metallic">PORT</span><span id="split-right" class="text-gradient-metallic">FOLIO</span>
+          </h1>
+
+          <!-- Phase 1 Kinetic Wordmark (Dot bounce + letter arc launch) -->
+          <div id="wordmark-stage" class="wordmark-stage is-active" aria-hidden="true">
+            <div id="wordmark-text" class="hero__wordmark hero__wordmark--intro">
+              <span class="wordmark-letter text-gradient-metallic">J</span><span class="wordmark-letter text-gradient-metallic">E</span><span class="wordmark-letter text-gradient-metallic">G</span><span class="wordmark-letter text-gradient-metallic">A</span><span class="wordmark-letter text-gradient-metallic">P</span><span class="wordmark-letter text-gradient-metallic">R</span><span class="wordmark-letter text-gradient-metallic">I</span><span class="wordmark-letter text-gradient-metallic">Y</span><span class="wordmark-letter text-gradient-metallic">A</span><span class="wordmark-letter text-gradient-metallic">N</span>
+            </div>
+            <span id="wordmark-dot" class="wordmark-dot"></span>
+            <span id="wordmark-glow" class="wordmark-glow"></span>
+          </div>
+
+        </div>
+
+        <!-- Keep the original photo intact. The vector viewport frames the same
+             portion of the photograph for the static and WebGL renderers. -->
+        <div class="hero__portrait-stage">
+          <svg id="hero-portrait-anchor" class="hero__portrait-anchor" viewBox="306 0 590 850" role="img" aria-label="Portrait of Jegapriyan D">
+            <defs>
+              <clipPath id="portrait-clip">
+                <path d="M409 876 L417 786 L415 724 L417 692 L412 672 L412 623 L417 567 Q416 529 446 514 L497 484 L513 470 L535 466 L551 435 L557 403 L541 350 Q521 336 505 310 L500 312 L493 308 L484 287 L478 263 L475 236 L484 238 L484 212 L471 192 Q443 157 454 122 Q460 95 492 78 L529 54 L551 43 L570 43 L573 35 L579 44 L604 33 Q624 33 654 55 Q690 58 704 88 Q719 111 708 147 L711 192 L717 195 L729 219 L725 241 L714 264 Q709 275 695 270 L694 331 L714 342 L743 359 L748 375 L778 374 L802 379 L824 375 L847 381 L864 378 L900 383 L930 389 L959 399 L959 876 Z"/>
+              </clipPath>
+            </defs>
+            <g transform="rotate(7 595 240)"><image href="assets/about-portrait.jpg" width="959" height="1280" clip-path="url(#portrait-clip)" /></g>
+          </svg>
+        </div>
+        <canvas id="hero-canvas" aria-hidden="true" class="hero__canvas"></canvas>
+        <div class="hero__base">
+          <div>
+            <p class="hero__place">Chennai, India</p>
+            <p class="hero__role">Forward Deployed<br /><em>AI Engineer</em></p>
+          </div>
+          <a href="#project" class="hero__work">View work <span aria-hidden="true">↓</span></a>
+          <a href="consulting/" class="hero__contact"><img class="hero-studio-logo" src="consulting/logo.png" alt="" width="48" height="34">JP Automation Studio <span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="display:inline-block;vertical-align:middle"><path d="M2 14 14 2M3 2h11v11" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></span></a>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           Section 2: About & The Stack (#about)
+           ================================================================= -->
+      <section id="about" class="about">
+        <div class="about__container">
+          <div class="about__grid">
+            <div class="about__left">
+              <span class="eyebrow">About me</span>
+              <h2 data-intro class="about__heading text-gradient-metallic">Intro</h2>
+            </div>
+
+            <div class="about__card">
+              <figure class="about__photo">
+                <img
+                  src="assets/about-portrait.jpg"
+                  alt="Jegapriyan D smiling, seated outdoors"
+                  width="959"
+                  height="1280"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <p id="about-scrub-text" lang="en" class="about__prose"></p>
+              <a class="about-studio" href="consulting/">
+                <img src="consulting/logo.png" alt="" width="90" height="64" loading="lazy">
+                <span><span class="about-studio__label">Founder · Independent AI automation studio</span><strong>JP Automation Studio</strong><span>Agentic AI, workflow engineering and end-to-end business automation.</span></span>
+                <span class="about-studio__visit">Explore Studio</span>
+              </a>
+              <div class="about__meta-bar">
+                <span>B.E. ECE · Chennai Institute of Technology (2024–2028)</span>
+                <a class="about__resume-link hover-rule" href="https://www.linkedin.com/in/jegapriyan-d-76a066340/" target="_blank" rel="noopener noreferrer">LinkedIn <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="display:inline-block;vertical-align:middle"><path d="M2 14 14 2M3 2h11v11" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a>
+                <a href="assets/Jegapriyan_D_Resume_FDE_AI_Engineer.pdf" download class="about__resume-link hover-rule">
+                  Download Resume <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="display:inline-block;vertical-align:middle"><path d="M2 14 14 2M3 2h11v11" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-band">
+          <div class="stack-band__top-rule" aria-hidden="true"></div>
+          <div class="stack-band__head">
+            <span class="stack-band__label">The stack</span>
+            <span class="stack-band__line" aria-hidden="true"></span>
+          </div>
+          <ul class="sr-only">
+            <li>LLM Integration, AI Agents, Agentic Workflows, Prompt Engineering, RAG, MCP, Workflow Automation, Human-in-the-Loop, Claude API</li>
+            <li>Python, JavaScript, Java, C, C++, Node.js, Express.js, REST APIs, PostgreSQL, MongoDB</li>
+            <li>Pydantic, Chroma, Zoho Analytics, Scikit-learn, OpenCV, EasyOCR, YOLO, Real-time Object Detection</li>
+            <li>Cursor, Git, GitHub, Excel, DSA, OOPs</li>
+          </ul>
+          <div id="stack-marquee-container" class="stack-rows"></div>
+        </div>
+      </section>
+
+      <section id="experience" class="experience page-band" aria-labelledby="experience-heading">
+        <div class="band-inner">
+          <h2 class="band-title" id="experience-heading" data-reveal>Experience <em>&amp; capabilities</em></h2>
+          <div class="career" data-reveal-group>
+            <div class="career__history">
+              <div class="career-entry">
+                <div class="micro">Jun 2026 – Present</div>
+                <h3>Zoho Analytics</h3>
+                <p class="career-role">AI Automation Intern</p>
+                <p>I shipped a page builder the web team uses daily. During my extended internship, I designed automation for much of an analytics implementation process I saw a five-person team handle manually. My first workflow turns discovery into a product requirements document (PRD) for client approval. I’m building a second agent to turn that approved PRD into a live dashboard.</p>
+                <a class="ink-link" href="#project">Explore all three internship projects ↓</a>
+                <p style="margin-top:1rem"><a class="ink-link" target="_blank" rel="noopener" href="https://www.linkedin.com/in/jegapriyan-d-76a066340/details/recommendations/">Manager &amp; mentor recommendations on LinkedIn →</a></p>
+              </div>
+              <div class="career-entry">
+                <div class="micro">2024 – 2028</div>
+                <h3>Chennai Institute of Technology</h3>
+                <p class="career-role">B.E. Electronics &amp; Communication Engineering</p>
+                <p>I study electronics and communication engineering while building AI and software projects and competing in national hackathons.</p>
+                <a class="ink-link" href="assets/Jegapriyan_D_Resume_FDE_AI_Engineer.pdf" download>Download résumé <span aria-hidden="true">↓</span></a>
+              </div>
+            </div>
+            <div class="capabilities">
+              <p class="micro">Engineering capabilities</p>
+              <div id="skills-menu" role="group" aria-label="Choose a capability"></div>
+              <div class="skill-detail" id="skill-detail" aria-live="polite"></div>
+            </div>
+          </div>
+          <section class="engineering-references" id="recommendations" aria-labelledby="references-heading">
+            <div class="micro">Professional recommendations · LinkedIn</div><h3 id="references-heading">Feedback from my manager and mentor</h3>
+            <div class="engineering-reference-grid">
+              <article><div class="micro">Manager · Zoho</div><h4>Jude Martin Antony</h4><p>Recognized my ownership of the AI website automation agent, its internal adoption, my extended internship and referral to a team with broader automation requirements.</p></article>
+              <article><div class="micro">Technical mentor · Zoho</div><h4>Vignesh Sankar</h4><p>Highlighted my understanding of requirements, technical learning, communication, initiative and delivery of a working AI website automation agent.</p></article>
+            </div>
+            <div class="engineering-endorsement"><div class="micro">LinkedIn skill endorsements</div><h4>Agentic AI &amp; Applied AI Engineering</h4><p>My Agentic AI skill is endorsed by my Zoho internship manager, Jude Martin Antony, and technical mentor, Vignesh Sankar. Both also recommend me for AI engineering, forward-deployed engineering and software development. <a class="ink-link" href="https://www.linkedin.com/in/jegapriyan-d-76a066340/details/skills/" target="_blank" rel="noopener noreferrer">View LinkedIn skills</a>.</p><div class="endorsement-skills"><span class="micro">Related skills demonstrated in my work</span><div><span>AI Agents</span><span>Agentic Workflows</span><span>Workflow Automation</span><span>LLM Integration</span><span>RAG</span><span>MCP &amp; Tool Calling</span><span>API Integration</span><span>Human-in-the-Loop Systems</span></div></div></div>
+            <p class="reference-source">Summaries of individual LinkedIn recommendations. <a class="ink-link" href="https://in.linkedin.com/in/jegapriyan-d-76a066340" target="_blank" rel="noopener noreferrer">Read the original recommendations</a>.</p>
+          </section>
+        </div>
+      </section>
+
+      <section id="project" class="projects page-band" aria-labelledby="projects-heading" aria-roledescription="carousel">
+        <div class="band-inner">
+          <div class="deck-header">
+            <h2 class="band-title" id="projects-heading">Selected <em>work</em></h2>
+            <div class="deck-controls">
+              <span id="slide-count" class="micro"></span>
+              <button type="button" class="deck-arrow" id="project-prev" aria-label="Previous project">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+              </button>
+              <button type="button" class="deck-arrow" id="project-next" aria-label="Next project">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="deck-stage-wrap">
+            <div class="deck-stage" id="projects-list"></div>
+            <button type="button" class="deck-edge-next" id="project-edge-next" aria-label="View next project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+          </div>
+          <div class="deck-discovery"><p>Explore all seven projects. Swipe or use the next arrow.</p><button type="button" id="project-auto-toggle" aria-pressed="false">Pause auto-advance</button></div>
+          <div class="deck-picker" role="group" aria-label="Jump to a project"></div>
+          <span id="slide-update" class="sr-only" aria-live="polite"></span>
+        </div>
+        <dialog id="work-viewer" aria-labelledby="viewer-name">
+          <div><h3 id="viewer-name"></h3><button type="button" aria-label="Close image" autofocus>×</button></div>
+          <figure tabindex="0"><img alt="" /></figure>
+        </dialog>
+      </section>
+
+      <!-- =================================================================
+           Section 5: Milestones & Recognition Grid (#milestones)
+           ================================================================= -->
+      <section id="milestones" class="milestones">
+        <div class="milestones__container">
+          <div class="milestones__header">
+            <div>
+              <span class="eyebrow">Recognition &amp; Highlights</span>
+              <h2 data-reveal-lines class="milestones__title">
+                <span class="line-mask">
+                  <span class="line milestones__title-line">
+                    <span class="text-gradient-metallic">Milestones</span>
+
+                  </span>
+                </span>
+              </h2>
+            </div>
+
+            <div class="milestone-filters" role="tablist" aria-label="Milestone categories">
+              <button type="button" class="m-filter is-active" data-filter="all" role="tab" aria-selected="true">All (6)</button>
+              <button type="button" class="m-filter" data-filter="internship" role="tab" aria-selected="false">Internship</button>
+              <button type="button" class="m-filter" data-filter="hackathon" role="tab" aria-selected="false">Hackathons</button>
+              <button type="button" class="m-filter" data-filter="campus" role="tab" aria-selected="false">Campus &amp; DSA</button>
+            </div>
+          </div>
+
+          <div id="milestones-grid" class="milestones-grid"></div>
+
+          <div class="dossier-banner" data-reveal>
+            <div class="dossier-banner__grid" aria-hidden="true"></div>
+            <div class="dossier-banner__content">
+              <div>
+                <span class="dossier-banner__eyebrow font-mono">RÉSUMÉ · 2026</span>
+                <h3 class="dossier-banner__heading">Experience &amp; projects</h3>
+                <p class="dossier-banner__copy">
+                  A one-page summary of my work at Zoho Analytics, selected projects, technical skills and hackathon results.
+                </p>
+              </div>
+              <div class="dossier-banner__actions">
+                <a href="assets/Jegapriyan_D_Resume_FDE_AI_Engineer.pdf" download class="dossier-btn-dark">
+                  Download Resume PDF
+                  <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                  </svg>
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/jegapriyan-d-76a066340"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="dossier-btn-outline"
+                >
+                  LinkedIn Profile
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Milestone Spotlight Modal -->
+      <div id="milestone-modal" class="m-modal" hidden>
+        <div class="m-modal__backdrop" data-modal-close></div>
+        <div class="m-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="m-modal-title">
+          <button type="button" class="m-modal__close" data-modal-close aria-label="Close modal">×</button>
+          <div class="m-modal__media">
+            <img id="m-modal-img" alt="" />
+          </div>
+          <div class="m-modal__body">
+            <div class="m-modal__top">
+              <span id="m-modal-badge" class="m-card__badge"></span>
+              <span id="m-modal-count" class="font-mono m-modal__count">1 / 6</span>
+            </div>
+            <p id="m-modal-meta" class="font-mono m-modal__meta"></p>
+            <h3 id="m-modal-title" class="m-modal__title"></h3>
+            <p id="m-modal-desc" class="m-modal__desc"></p>
+            <div class="m-modal__footer">
+              <a id="m-modal-link" href="#milestones" target="_blank" rel="noopener noreferrer" class="btn-pill-accent">
+                Open Reference <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="display:inline-block;vertical-align:middle"><path d="M2 14 14 2M3 2h11v11" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+              </a>
+              <div class="m-modal__nav">
+                <button type="button" id="m-modal-prev" class="shelf-arrow-btn" aria-label="Previous milestone">←</button>
+                <button type="button" id="m-modal-next" class="shelf-arrow-btn" aria-label="Next milestone">→</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section id="collaboration" class="collaboration page-band" aria-labelledby="consult-title">
+        <div class="band-inner">
+          <div class="consult-grid">
+            <div class="consult-intro" data-reveal>
+              <p class="micro">For small businesses &amp; individual managers</p>
+              <img class="studio-mark" src="consulting/logo.png" alt="JP Automation Studio arrow logo" width="96" height="68" loading="lazy"><h2 class="band-title" id="consult-title">JP Automation <em>Studio</em></h2>
+              <p>I build AI agents and integrated systems for teams and independent professionals in Chennai and remotely. We map how work moves through your team, then automate the tasks or full stages that AI can handle reliably. You keep control of decisions, exceptions and approvals.</p>
+              <p><a class="btn-pill-accent" href="consulting/">Explore workflows &amp; case studies</a></p>
+              <a class="btn-pill-accent" id="consult-email" href="consulting/#assessment">Discuss your workflow <svg width="16" height="16" fill="none" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14 14 2M3 2h11v11" stroke="currentColor" stroke-width="1.7"/></svg></a>
+            </div>
+            <div class="ops" data-reveal>
+              <div class="ops-top"><h3>Workflow monitor</h3><span class="micro">Demo data</span></div>
+              <div class="consult-options" role="group" aria-label="Dashboard example">
+                <button type="button" data-audience="owner" aria-pressed="true">Small business</button>
+                <button type="button" data-audience="manager" aria-pressed="false">Individual manager</button>
+              </div>
+              <div id="ops-example" aria-live="polite"></div>
+            </div>
+          </div>
+          <h3 class="process-title">How I work with your team</h3>
+          <ol class="consult-steps" data-reveal-group>
+            <li><h4>On-site discovery</h4><p>I visit your workplace, talk to the employees who do the work and follow one task from start to finish. Together we identify delays, repeated data entry and missed handoffs.</p></li>
+            <li><h4>Workflow design</h4><p>I map the tools, data and people involved. We choose a first workflow, agree on access and approval rules, and record how long it takes today.</p></li>
+            <li><h4>Build and connect</h4><p>I build the internal tool, connect your inbox, spreadsheets or CRM, and automate routine steps. Your staff test real scenarios and keep control of sensitive decisions.</p></li>
+            <li><h4>Monitoring and handover</h4><p>I train staff to use one dashboard for agent runs, approvals and failures. Monthly care covers health checks, fixes and a review of results against the baseline.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           Section 7: Contact & Footer (#contact)
+           ================================================================= -->
+      <section id="contact" class="contact">
+        <canvas id="contact-canvas" class="contact__bg-canvas" aria-hidden="true"></canvas>
+        <div class="contact__scrim-1" aria-hidden="true"></div>
+        <div class="contact__scrim-2" aria-hidden="true"></div>
+
+        <div class="contact__inner">
+          <div class="contact__grid">
+            <div class="contact__left">
+              <div data-reveal>
+                <span class="avail-pill">
+                  <span class="avail-dot-wrap">
+                    <span class="animate-halo"></span>
+                    <span class="avail-dot-core"></span>
+                  </span>
+                  Available for work
+                </span>
+              </div>
+
+              <h2 data-reveal-lines class="contact__heading">
+                <span class="line-mask"><span class="line text-gradient-metallic">Get in touch</span></span>
+              </h2>
+
+              <p data-reveal data-reveal-delay="0.15" class="contact__copy">
+                Hiring an AI engineer or looking for help with a recurring task? Tell me what you’re working on and where you’re getting stuck.
+              </p>
+
+              <div data-reveal-group="0.12" class="contact__actions">
+                <a
+                  data-magnetic="0.28"
+                  href="https://wa.me/919360260470?text=Hi%20Jegapriyan%2C%20I%20found%20your%20portfolio%20and%20I'd%20like%20to%20talk."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-btn-primary"
+                >
+                  Message on WhatsApp
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.18-.53.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.24-.86.84-.86 2.05s.88 2.38 1 2.54c.13.17 1.74 2.65 4.2 3.72.59.25 1.05.4 1.4.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.11-.22-.17-.47-.29z" />
+                  </svg>
+                </a>
+
+                <a data-magnetic="0.28" href="mailto:jegapriyan2006@gmail.com" class="contact-btn-ghost">
+                  Send an email
+                  <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l9 6 9-6M4 5h16a1 1 0 011 1v12a1 1 0 01-1 1H4a1 1 0 01-1-1V6a1 1 0 011-1z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <div class="contact__right">
+              <div data-contact-panel class="contact-panel">
+                <a href="mailto:jegapriyan2006@gmail.com" class="contact-row">
+                  <span data-row-inner style="min-width:0;">
+                    <span class="contact-row__label">Email</span>
+                    <span class="contact-row__value" style="word-break:break-all;">jegapriyan2006@gmail.com</span>
+                  </span>
+                  <svg class="contact-row__arrow" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M8 7h9v9" />
+                  </svg>
+                </a>
+
+                <a href="tel:+919360260470" class="contact-row">
+                  <span data-row-inner style="min-width:0;">
+                    <span class="contact-row__label">Phone</span>
+                    <span class="contact-row__value">+91 93602 60470</span>
+                  </span>
+                  <svg class="contact-row__arrow" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M8 7h9v9" />
+                  </svg>
+                </a>
+
+                <div class="contact-row">
+                  <span data-row-inner style="min-width:0;">
+                    <span class="contact-row__label">Based in</span>
+                    <span class="contact-row__value">Chennai, India</span>
+                  </span>
+                </div>
+
+                <div class="contact-elsewhere">
+                  <div data-row-inner>
+                    <p class="contact-row__label" style="margin-bottom:1rem;">Elsewhere</p>
+                    <div class="social-circles">
+                      <a
+                        data-magnetic="0.35"
+                        href="https://github.com/Jegapriyan07"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="GitHub"
+                        title="GitHub"
+                        class="social-circle"
+                      >
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                        </svg>
+                      </a>
+
+                      <a
+                        data-magnetic="0.35"
+                        href="https://www.linkedin.com/in/jegapriyan-d-76a066340"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="LinkedIn"
+                        title="LinkedIn"
+                        class="social-circle"
+                      >
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                          <rect width="4" height="12" x="2" y="9" />
+                          <circle cx="4" cy="4" r="2" />
+                        </svg>
+                      </a>
+
+                      <a
+                        data-magnetic="0.35"
+                        href="https://leetcode.com/JEGAPRIYAN_D/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="LeetCode"
+                        title="LeetCode (150+ problems solved)"
+                        class="social-circle"
+                      >
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M14.5 4.5 7 12l7.5 7.5" />
+                          <path d="M10.5 14h8" />
+                          <path d="M16.5 7.5 19 10" />
+                        </svg>
+                      </a>
+
+                      <a
+                        data-magnetic="0.35"
+                        href="http://www.skillrack.com/profile/491036/aca929a4931b5bf8863c1385a2be700af62ae5de"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="SkillRack"
+                        title="SkillRack (360+ solved)"
+                        class="social-circle"
+                      >
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <polyline points="4 17 10 11 4 5" />
+                          <line x1="12" y1="19" x2="20" y2="19" />
+                        </svg>
+                      </a>
+
+                      <a
+                        data-magnetic="0.35"
+                        href="assets/Jegapriyan_D_Resume_FDE_AI_Engineer.pdf"
+                        download
+                        aria-label="Resume PDF"
+                        title="Download Resume PDF"
+                        class="social-circle"
+                      >
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                          <polyline points="14 2 14 8 20 8" />
+                          <line x1="12" y1="18" x2="12" y2="12" />
+                          <polyline points="9 15 12 18 15 15" />
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <div class="site-footer__inner">
+            <p>&copy; <span id="footer-year"></span> Jegapriyan D. All rights reserved.</p>
+            <nav aria-label="Footer" class="footer-nav">
+              <a href="#home">Home</a>
+              <a href="#about">About</a>
+              <a href="#experience">Experience</a>
+              <a href="#project">Projects</a>
+              <a href="#milestones">Milestones</a>
+              <a href="#collaboration">Automation Studio</a>
+              <a href="consulting/" style="display:block;margin-top:.6rem">JP Automation Studio →</a>
+              <span class="footer-sep" aria-hidden="true"></span>
+              <a href="assets/Jegapriyan_D_Resume_FDE_AI_Engineer.pdf" download>Resume PDF</a>
+              <a href="https://github.com/Jegapriyan07" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </nav>
+          </div>
+        </footer>
+      </section>
+    </main>
+
+    <script src="assets/vendor/gsap.min.js"></script>
+    <script src="assets/vendor/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
