@@ -19,7 +19,7 @@
   const ABOUT_TOKENS = [
     { text: "I’m" },
     { text: "Jegapriyan D,", className: "word-bold text-gradient-name" },
-    { text: "an AI engineer, founder of JP Automation Studio and electronics student in Chennai." },
+    { text: "an AI engineer offering freelance automation services and an electronics student in Chennai." },
     { text: "At Zoho Analytics,", className: "word-strong" },
     { text: "I shipped a web page builder and developed a workflow that turns discovery calls into requirements for client approval. I’m building an agent to turn those approved requirements into live dashboards." },
     { text: "I bring that same review process to my studio work.", className: "word-strong" },
