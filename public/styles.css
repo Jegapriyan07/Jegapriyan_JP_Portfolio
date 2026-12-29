@@ -1023,6 +1023,7 @@ ul, ol {
 #project-next:hover {background:#fff;}
 .deck-stage {display:grid;overflow:clip;margin:clamp(1.8rem,2.8vw,3.25rem) 0;touch-action:pan-y pinch-zoom;}
 .work-slide {grid-area:1/1;display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:4.6vw;min-width:0;}
+.work-slide--text-only {grid-template-columns:minmax(0,1fr);max-width:58rem;margin-inline:auto;}
 .work-slide[inert] {display:none;}
 .work-media {position:relative;overflow:hidden;border-radius:1rem;background:#111;cursor:zoom-in;width:100%;aspect-ratio:1.6;box-shadow:0 0 0 1px #ffffff10;}
 .work-media:focus-visible {outline-offset:-4px;}

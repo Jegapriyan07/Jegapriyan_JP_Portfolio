@@ -128,7 +128,7 @@
       label: "PRD workflow",
       description: "I built a workflow that separates facts from assumptions in discovery transcripts. Analysts validate field mappings and resolve gaps in Excel. The result is a testable specification for client approval, the starting point for stage two.",
       alt: "Transcripts and stakeholder answers feed metadata mapping, Excel validation and a final requirements document.",
-      image: "assets/projects/requirements-prd.svg",
+      image: null,
       primaryLabel: "GitHub Repo",
       primaryHref: "https://github.com/Jegapriyan07/Zoho_PRD_Automation",
       secondaryLabel: "LinkedIn",
@@ -368,11 +368,8 @@
     const arrow = '<svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14 14 2M3 2h11v11" stroke="currentColor" fill="none" stroke-width="1.6"/></svg>';
     const total = PROJECTS.length;
     stage.innerHTML = PROJECTS.map((p,i) => `
-      <article class="work-slide" role="group" aria-roledescription="slide" aria-label="${i+1} of ${total}" inert>
-        <button type="button" class="work-media" aria-label="Enlarge ${p.name} illustration">
-          <img src="${p.image}" alt="${p.alt}" draggable="false" decoding="async" />
-          <span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M4 15v5h5m6 0h5v-5"/></svg></span>
-        </button>
+      <article class="work-slide${p.image ? "" : " work-slide--text-only"}" role="group" aria-roledescription="slide" aria-label="${i+1} of ${total}" inert>
+        ${p.image ? `<button type="button" class="work-media" aria-label="Enlarge ${p.name} illustration"><img src="${p.image}" alt="${p.alt}" draggable="false" decoding="async" /><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M4 15v5h5m6 0h5v-5"/></svg></span></button>` : ""}
         <div class="work-copy">
           <p class="micro">${p.category}</p>
           <h3 class="${i < 2 ? "analytics-title" : ""}">${p.name}</h3>
@@ -423,7 +420,7 @@
       if (previous === current || reducedMotion()) return;
       const timing = { duration: 540, easing: "cubic-bezier(.2,.7,.16,1)" };
       previous.animate([{visibility:"visible", opacity:1}, {visibility:"visible", opacity:0, transform:`translateX(${-direction*12}%) scale(.97)`}], { duration: 280, easing:"ease-out" });
-      current.querySelector(".work-media").animate([{transform:`translateX(${direction*30}%) scale(.89)`, opacity:0}, {transform:"none",opacity:1}], timing);
+      current.querySelector(".work-media")?.animate([{transform:`translateX(${direction*30}%) scale(.89)`, opacity:0}, {transform:"none",opacity:1}], timing);
       Array.from(current.querySelector(".work-copy").children).forEach((el, i) => {
         el.animate([{opacity:0,transform:`translateX(${direction*65}px)`},{opacity:1,transform:"none"}], {...timing,delay:40+i*45,fill:"backwards"});
       });
@@ -1242,7 +1239,7 @@ void main() {
       });
     }
 
-    const atlasSources = PROJECTS.slice(0, 4).map(p => p.image);
+    const atlasSources = PROJECTS.slice(0, 4).map(p => p.image).filter(Boolean);
     Promise.all([
       loadImg(anchor.querySelector("image").getAttribute("href")),
       Promise.all(atlasSources.map(loadImg))
