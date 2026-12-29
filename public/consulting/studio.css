@@ -25,9 +25,9 @@
 /* Expanded founder and verified recommendation section; original studio theme. */
 .founder-section{padding-block:clamp(65px,7vw,108px);border-top:1px solid var(--line)}
 .founder-heading{margin-bottom:30px}.founder-heading h2{margin:12px 0}
-.founder-profile{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:clamp(26px,5vw,76px);align-items:center}
+.founder-profile{display:grid;grid-template-columns:minmax(260px,.85fr) 1.25fr;gap:clamp(26px,5vw,76px);align-items:center}
 .founder-profile figure{margin:0;position:relative;background:#e5ede1;border-radius:20px;overflow:hidden;border:1px solid var(--line)}
-.founder-profile figure img{width:100%;object-fit:cover;object-position:center top;height:auto;aspect-ratio:4/4.2;display:block}
+.founder-profile figure img{width:100%;object-fit:cover;object-position:center 32%;height:auto;aspect-ratio:4/4.2;display:block}
 .founder-profile figcaption{padding:17px 22px;display:grid;gap:4px;font-size:15px;color:#426251}
 .founder-profile figcaption strong{font-size:20px;color:var(--forest)}
 .founder-copy h3{font:900 clamp(30px,3.4vw,49px)/1.1 Tight,Arial,sans-serif;margin:14px 0 18px;letter-spacing:-.035em}
@@ -43,7 +43,7 @@
 .rec-person h4{font-size:19px;line-height:1.25;margin:0}.rec-person p{font-size:14px;margin-top:3px}.rec-content{font-size:17px;line-height:1.6;margin-bottom:20px}
 .rec-tag{font-size:13px;color:#1a6748;padding-top:15px;border-top:1px solid var(--line);margin-top:auto;font-weight:600}
 .rec-source{font-size:14px;margin-top:17px;max-width:none}.rec-source a{font-weight:700}
-@media(max-width:760px){.founder-section{padding-block:44px}.founder-profile,.recommendation-grid{grid-template-columns:1fr;gap:22px}.founder-profile figure{max-width:330px}.founder-heading{margin-bottom:22px}.founder-copy h3{font-size:31px}.founder-copy .founder-lead{font-size:18px}.recommendations{margin-top:35px;padding-top:26px}.rec-person h4{font-size:18px}.rec-content{font-size:16px}}
+@media(max-width:760px){.founder-section{padding-block:44px}.founder-profile,.recommendation-grid{grid-template-columns:1fr;gap:22px}.founder-profile figure{max-width:390px}.founder-heading{margin-bottom:22px}.founder-copy h3{font-size:31px}.founder-copy .founder-lead{font-size:18px}.recommendations{margin-top:35px;padding-top:26px}.rec-person h4{font-size:18px}.rec-content{font-size:16px}}
 
 .skill-endorsement{margin-top:20px;padding:21px 25px;background:var(--soft);border:1px solid var(--line);border-radius:12px}.skill-endorsement strong{display:block;font-size:24px;line-height:1.3;margin:5px 0}.skill-endorsement p{font-size:16px;max-width:none}.skill-endorsement a{display:inline-block;margin-top:9px;font-size:15px;font-weight:700;color:var(--leaf)}
 
